@@ -1,0 +1,265 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Matheus.dev | Data-Driven Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#32353c",
+                    "secondary-fixed": "#dae2fd",
+                    "background": "#10131a",
+                    "on-background": "#e1e2ec",
+                    "on-tertiary-container": "#461f00",
+                    "on-error": "#690005",
+                    "surface-container": "#1d2027",
+                    "secondary-container": "#3f465c",
+                    "on-primary": "#002e6a",
+                    "primary-container": "#4d8eff",
+                    "outline-variant": "#424754",
+                    "secondary": "#bec6e0",
+                    "tertiary-fixed": "#ffdcc6",
+                    "secondary-fixed-dim": "#bec6e0",
+                    "on-surface": "#e1e2ec",
+                    "surface-variant": "#32353c",
+                    "on-primary-fixed-variant": "#004395",
+                    "primary-fixed-dim": "#adc6ff",
+                    "inverse-surface": "#e1e2ec",
+                    "surface-bright": "#363941",
+                    "on-primary-fixed": "#001a42",
+                    "primary-fixed": "#d8e2ff",
+                    "tertiary-container": "#df7412",
+                    "inverse-on-surface": "#2e3038",
+                    "on-secondary": "#283044",
+                    "tertiary": "#ffb786",
+                    "inverse-primary": "#005ac2",
+                    "on-surface-variant": "#c2c6d6",
+                    "on-tertiary-fixed": "#311400",
+                    "on-tertiary": "#502400",
+                    "primary": "#adc6ff",
+                    "on-secondary-fixed-variant": "#3f465c",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#ffb786",
+                    "surface-container-high": "#272a31",
+                    "surface-dim": "#10131a",
+                    "surface-tint": "#adc6ff",
+                    "on-primary-container": "#00285d",
+                    "error": "#ffb4ab",
+                    "surface": "#10131a",
+                    "surface-container-lowest": "#0b0e15",
+                    "on-tertiary-fixed-variant": "#723600",
+                    "surface-container-low": "#191b23",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed": "#131b2e",
+                    "on-secondary-container": "#adb4ce",
+                    "outline": "#8c909f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-desktop": "8rem",
+                    "stack-lg": "2rem",
+                    "section-gap-mobile": "4rem",
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1rem",
+                    "container-max": "1200px",
+                    "gutter": "1.5rem"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "display": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-mobile": ["Inter"],
+                    "body-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<link href="./style.css" rel="stylesheet"/>
+</head>
+<body class="selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/10 h-20">
+<div class="flex justify-between items-center h-full px-6 md:px-12 max-w-[1200px] mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tight text-on-surface dark:text-on-surface">MATHEUS</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about" id="nav-about">Sobre</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#skills" id="nav-skills">Tecnologias</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#projects" id="nav-projects">Projetos</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact" id="nav-contact">Contato</a>
+</div>
+<div class="lang-switch px-2.5 py-1.5 rounded-md transition-all">
+<label class="sr-only" for="language-select">Selecionar idioma</label>
+<select aria-label="Selecionar idioma" class="bg-transparent outline-none cursor-pointer text-[12px] font-semibold tracking-wide" id="language-select">
+<option selected value="pt">PT</option>
+<option value="en">EN</option>
+<option value="es">ES</option>
+</select>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-6 md:px-12 py-24 md:py-40 flex flex-col items-start gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary font-label-sm text-label-sm" id="hero-badge">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span id="hero-badge-text">Available for New Challenges</span>
+            </div>
+<div class="space-y-4">
+<h1 class="font-display text-display md:text-8xl text-on-surface">Matheus</h1>
+<h2 class="font-headline-lg text-headline-lg text-primary max-w-2xl" id="hero-title">Desenvolvedor em formação focado em Dados</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl" id="hero-description">
+                    Estudo Python, SQL e desenvolvimento web para criar soluções organizadas, funcionais e modernas. Transformando dados brutos em insights estruturados.
+                </p>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="inline-flex items-center gap-2 border border-outline-variant text-on-surface px-8 py-3 rounded-lg font-label-md text-label-md hover:bg-surface-variant transition-all" href="https://github.com/mansurkv" id="hero-github-link" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-sm">code</span>
+<span id="hero-github-label">GitHub</span>
+                </a>
+<a class="inline-flex items-center gap-2 border border-outline-variant text-on-surface px-8 py-3 rounded-lg font-label-md text-label-md hover:bg-surface-variant transition-all" href="https://www.linkedin.com/in/matheus-mansur-3108ba350/" id="hero-linkedin-link" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-sm">share</span>
+<span id="hero-linkedin-label">LinkedIn</span>
+                </a>
+<a class="inline-flex items-center gap-2 border border-outline-variant text-on-surface px-8 py-3 rounded-lg font-label-md text-label-md hover:bg-surface-variant transition-all" download href="./assets/pdf/curriculo-matheus.pdf" id="hero-cv-link">
+<span class="material-symbols-outlined text-sm">download</span>
+<span id="hero-cv-label">Currículo</span>
+                </a>
+</div>
+</section>
+<!-- About Section -->
+<section class="max-w-[1200px] mx-auto px-6 md:px-12 py-24 grid md:grid-cols-2 gap-16 items-center" id="about">
+<div class="space-y-6">
+<h3 class="font-headline-lg text-headline-lg text-on-surface" id="about-title">Sobre Mim</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="about-p1">
+                    Minha jornada na tecnologia começou com uma curiosidade insaciável sobre como as informações são processadas. Hoje, foco em dominar o ecossistema de dados, utilizando Python para automação e análise, e SQL para estruturação de bancos de dados eficientes.
+                </p>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed" id="about-p2">
+                    Acredito que a clareza técnica e o design funcional devem caminhar juntos. Por isso, aplico conceitos de desenvolvimento web para apresentar resultados de forma profissional e intuitiva.
+                </p>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-tertiary/20 rounded-2xl blur-2xl opacity-50 group-hover:opacity-100 transition duration-1000"></div>
+<figure class="relative glass-card p-3 rounded-2xl border border-outline-variant/20">
+<img alt="Foto de perfil de Matheus" class="w-full h-[420px] object-cover rounded-xl" id="about-photo" src="./assets/images/profile.jpg"/>
+</figure>
+</div>
+</section>
+<!-- Technologies Section -->
+<section class="max-w-[1200px] mx-auto px-6 md:px-12 py-24" id="skills">
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-12" id="skills-title">Tecnologias</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Python Card -->
+<div class="glass-card p-8 rounded-2xl flex flex-col gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">terminal</span>
+<h4 class="font-headline-md text-headline-md text-on-surface" id="skills-python-title">Python</h4>
+<p class="font-label-md text-label-md text-on-surface-variant" id="skills-python-desc">Scripts de automação, limpeza de dados e análise exploratória.</p>
+</div>
+<!-- SQL Card -->
+<div class="glass-card p-8 rounded-2xl flex flex-col gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">database</span>
+<h4 class="font-headline-md text-headline-md text-on-surface" id="skills-sql-title">SQL</h4>
+<p class="font-label-md text-label-md text-on-surface-variant" id="skills-sql-desc">Consultas complexas e gerenciamento de bases relacionais.</p>
+</div>
+<!-- PostgreSQL Card -->
+<div class="glass-card p-8 rounded-2xl flex flex-col gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">storage</span>
+<h4 class="font-headline-md text-headline-md text-on-surface" id="skills-postgres-title">PostgreSQL</h4>
+<p class="font-label-md text-label-md text-on-surface-variant" id="skills-postgres-desc">Modelagem de dados e desempenho em sistemas de larga escala.</p>
+</div>
+<!-- Git Card -->
+<div class="glass-card p-8 rounded-2xl flex flex-col gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">account_tree</span>
+<h4 class="font-headline-md text-headline-md text-on-surface" id="skills-git-title">Git/GitHub</h4>
+<p class="font-label-md text-label-md text-on-surface-variant" id="skills-git-desc">Controle de versão e colaboração técnica em equipe.</p>
+</div>
+</div>
+</section>
+<!-- Projects Section (Bento Grid Inspired) -->
+<section class="max-w-[1200px] mx-auto px-6 md:px-12 py-24" id="projects">
+<div class="flex justify-between items-end mb-12">
+<h3 class="font-headline-lg text-headline-lg text-on-surface" id="projects-title">Projetos em Destaque</h3>
+</div>
+<div class="glass-card rounded-2xl overflow-hidden flex flex-col">
+<div class="h-64 bg-surface-container relative">
+<img alt="Screenshot do projeto de controle financeiro" class="w-full h-full object-cover opacity-60" src="./assets/images/projeto-controle-financeiro.png"/>
+</div>
+<div class="p-8 flex flex-col gap-4">
+<h4 class="font-headline-md text-headline-md text-on-surface" id="project-main-title">Controle Financeiro</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl" id="project-main-description">Sistema desenvolvido em Python para organização financeira pessoal, permitindo controle de entradas, saídas e exportação de dados.</p>
+<p class="font-label-md text-label-md text-on-surface-variant" id="project-main-tech-label">Tecnologias:</p>
+<p class="font-label-md text-label-md text-on-surface" id="project-main-tech-values">Python • SQLite • GitHub</p>
+<div class="flex gap-4 mt-4">
+<a class="inline-flex items-center gap-2 border border-outline-variant text-on-surface px-6 py-2 rounded-lg font-label-sm text-label-sm hover:bg-surface-variant transition-all" href="https://github.com/mansurkv/controle-financeiro" id="project-main-view" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-sm">open_in_new</span><span id="project-main-view-label">Ver Projeto</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="max-w-[1200px] mx-auto px-6 md:px-12 py-24 mb-24" id="contact">
+<div class="glass-card p-12 md:p-20 rounded-3xl text-center space-y-8 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent pointer-events-none"></div>
+<h3 class="font-display text-display-mobile md:text-display text-on-surface relative z-10" id="contact-title">Vamos conversar?</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto relative z-10" id="contact-description">
+                    Estou sempre aberto a novas oportunidades, projetos e conexões na área de tecnologia e dados.
+                    Se quiser conversar sobre projetos, desenvolvimento ou oportunidades profissionais, entre em contato.
+                </p>
+<div class="flex flex-wrap justify-center gap-6 relative z-10 pt-8">
+<a class="flex items-center gap-3 text-headline-md font-headline-md text-on-surface hover:text-primary transition-colors" href="mailto:mathmansurkv@gmail.com" id="contact-email-link">
+<span class="material-symbols-outlined">mail</span><span id="contact-email-label">Email</span>
+                    </a>
+<a class="flex items-center gap-3 text-headline-md font-headline-md text-on-surface hover:text-primary transition-colors" href="https://www.linkedin.com/in/matheus-mansur-3108ba350/" id="contact-linkedin-link" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">share</span><span id="contact-linkedin-label">LinkedIn</span>
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/10 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-6 md:px-12 max-w-[1200px] mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-sm text-headline-sm font-bold text-on-surface" id="footer-brand">MATHEUS.DEV</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant" id="footer-copy">© 2026 Matheus</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant" id="footer-role">Desenvolvedor focado em Dados</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 underline-offset-4 transition-colors" href="https://github.com/mansurkv" id="footer-github-link" rel="noopener noreferrer" target="_blank"><span id="footer-github-label">GitHub</span></a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 underline-offset-4 transition-colors" href="https://www.linkedin.com/in/matheus-mansur-3108ba350/" id="footer-linkedin-link" rel="noopener noreferrer" target="_blank"><span id="footer-linkedin-label">LinkedIn</span></a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary/30 underline-offset-4 transition-colors" href="mailto:mathmansurkv@gmail.com" id="footer-email-link"><span id="footer-email-label">Email</span></a>
+</div>
+</div>
+</footer>
+<script src="./script.js"></script>
+</body></html>
+
+
+
+
+
